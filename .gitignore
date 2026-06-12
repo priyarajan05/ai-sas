@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+.npm-cache/
+
+# Environment variables — NEVER commit this file
+.env
+.env.local
+.env.production
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
